@@ -111,24 +111,36 @@ object-fit:cover;
 }
 
 .price{
-position:absolute;
-left:0;
-right:0;
-top:40%;
-margin:auto;
-width:90px;
-height:90px;
-border-radius:50%;
-background:#0d4734;
-color:white;
-display:flex;
-justify-content:center;
-align-items:center;
-flex-direction:column;
-font-weight:600;
-z-index:5;
-}
 
+position:absolute;
+
+left:20px;
+
+top:40%;
+
+width:90px;
+
+height:90px;
+
+border-radius:50%;
+
+background:#0d4734;
+
+color:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+font-weight:600;
+
+z-index:5;
+
+}
 /* FEATURES */
 
 .features{
